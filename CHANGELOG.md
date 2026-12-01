@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-26)
+## Unreleased (2026-12-01)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`9bfb113`](https://github.com/stdlib-js/stdlib/commit/9bfb1131b22a421b4646715fe8f9b6889ab75c7a) - **refactor:** use `constants/float32/nan` in `math/base/special/heavisidef` [(#17021)](https://github.com/stdlib-js/stdlib/pull/17021) _(by Debojit Dey)_
 -   [`59c9969`](https://github.com/stdlib-js/stdlib/commit/59c9969a580e74428505ba91634607f110ec71bf) - **bench:** refactor to use string interpolation in `math/base/special` [(#11388)](https://github.com/stdlib-js/stdlib/pull/11388) _(by Karan Anand)_
 
 </details>
@@ -24,8 +25,9 @@
 
 ### Contributors
 
-A total of 1 person contributed to this release. Thank you to this contributor:
+A total of 2 people contributed to this release. Thank you to the following contributors:
 
+-   Debojit Dey
 -   Karan Anand
 
 </section>
